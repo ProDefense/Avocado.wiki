@@ -1,5 +1,8 @@
 # Welcome to ProDefense's Avocado Wiki 
-# Table of Contents 
+This is a Command and Control (C2) framework for the purpose of adversary emulation. 
+Red teams are implemented to help improve a company's cybersecurity by simulating real cyber threats in order to expose weaknesses that may exist. Therefore our framework is meant to be used by red teams in order to emulate offensive engagement on a network. 
+
+##  Table of Contents 
 1) GUI (Graphic User Interface) 
 2) Server Database 
 3) Implant AV and EDR Detection 
