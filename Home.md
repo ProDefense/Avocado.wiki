@@ -8,5 +8,5 @@ This is a Command and Control **(C2)** framework for the purpose of adversary em
 3) [Implant AV and EDR Evasion ](https://github.com/ProDefense/Avocado/wiki/Implant-AV-and-EDR-Evasion) 
 4) [Operator Software](https://github.com/ProDefense/Avocado/wiki/Operator-Software)
 5) [mTLS Certificates ](https://github.com/ProDefense/Avocado/wiki/mTLS-Certificates) 
-6) Implant 
+6) [Implant](https://github.com/ProDefense/Avocado/wiki/Implant)
 7) CLI 
