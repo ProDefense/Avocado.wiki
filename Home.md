@@ -5,7 +5,7 @@ This is a Command and Control **(C2)** framework for the purpose of adversary em
 ##  Table of Contents 
 1) [GUI (Graphic User Interface)](https://github.com/ProDefense/Avocado/wiki/GUI-(Graphic-User-Interface))
 2) [Server Database](https://github.com/ProDefense/Avocado/wiki/Server-Database)
-3) Implant AV and EDR Detection 
+3) [Implant AV and EDR Evasion ](https://github.com/ProDefense/Avocado/wiki/Implant-AV-and-EDR-Evasion) 
 4) Operator Software 
 5) mTLS Certificates 
 6) Implant 
