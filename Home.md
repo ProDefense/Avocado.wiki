@@ -8,6 +8,6 @@ This is a Command and Control **(C2)** framework for the purpose of adversary em
 2) [GUI (Graphic User Interface)](https://github.com/ProDefense/Avocado/wiki/GUI-(Graphic-User-Interface))
 3) [Implant](https://github.com/ProDefense/Avocado/wiki/Implant)
 4) [Implant AV and EDR Evasion ](https://github.com/ProDefense/Avocado/wiki/Implant-AV-and-EDR-Evasion) 
-5) [Operator Software](https://github.com/ProDefense/Avocado/wiki/Operator-Software)
-6) [mTLS Certificates ](https://github.com/ProDefense/Avocado/wiki/mTLS-Certificates) 
+5) [mTLS Certificates ](https://github.com/ProDefense/Avocado/wiki/mTLS-Certificates) 
+6) [Operator Software](https://github.com/ProDefense/Avocado/wiki/Operator-Software)
 7) [Server Database](https://github.com/ProDefense/Avocado/wiki/Server-Database)
