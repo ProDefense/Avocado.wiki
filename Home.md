@@ -9,4 +9,4 @@ This is a Command and Control **(C2)** framework for the purpose of adversary em
 4) [Operator Software](https://github.com/ProDefense/Avocado/wiki/Operator-Software)
 5) [mTLS Certificates ](https://github.com/ProDefense/Avocado/wiki/mTLS-Certificates) 
 6) [Implant](https://github.com/ProDefense/Avocado/wiki/Implant)
-7) CLI 
+7) [CLI](https://github.com/ProDefense/Avocado/wiki/CLI) 
